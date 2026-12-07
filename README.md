@@ -4,7 +4,7 @@
 
 ##  Estudante de TI | Desenvolvimento de Sistemas | Banco de Dados | Redes e Infraestrutura | Foco em DevOps | Engenheiro de Prompt Apaixonado por tecnologia, praticidade e inclusão
 
-Sou estudante de Tecnologia da Informação pelo SENAC, em constante desenvolvimento técnico, com interesse em desenvolvimento de sistemas, infraestrutura de TI, bancos de dados e automação. Busco transformar conhecimentos teóricos em soluções práticas por meio de projetos acadêmicos e pessoais.
+Sou estudante de Tecnologia da Informação pelo SENAC, em constante desenvolvimento técnico, com interesse em desenvolvimento de sistemas, infraestrutura de redes, bancos de dados e automação. Busco transformar conhecimentos teóricos em soluções práticas por meio de projetos acadêmicos e pessoais.
 
 
 <p align="left">
